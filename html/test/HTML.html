@@ -1,0 +1,217 @@
+<!doctype html>
+<html>
+  <head>
+     <meta charset="UTF-8"/>
+     <title>Book store</title>
+     <meta name="description"content="this is our book store"/>
+     <!--دي عيشه قمر-->
+     <!--blank ده بيخلي اللينك يفتح في صفحه جديده-->
+     <!--<a> ده بيكون للينكس-->
+     <!--title الي بيتكتب جوا ال<a>ده بينعمله لمت بنكون عوزين يزهر حاجه معين
+        قبل ما نضغط علي اللينك-->
+        <!--<img> 
+        src=source of the image if i want to enter folders "/"if iwant to go out "../"
+         ,,alt=alternate text-->
+         <!--<ul>=unorder list
+            <ol>=orderd list-->
+                <!--<ol reverse>=reverses the order
+                    <ol start=""=start from position-->
+                        <!--type of ordering-->
+                        <!--<li value="">=does the same job as the <ol start-->
+  </head>
+  <body>
+    <h1> Book store </h1>
+    <p> this is my book store ,<mark>welcome</mark> </p>
+    <p> we have a <b>Big</b> sale </p>
+    <p> we have a <strong>Big</strong> sale </p>
+    <p> we have a <i>Big</i> sale </p>
+    <p> we have a <u>Big</u> sale </p>
+    <p><del>100</del>50</p>
+    <p>h<sup>2</sup>o</p>
+    <p>h<sub>2</sub>o</p>
+    <a href="https://google.com"target ="_blank" title ="go to google">Google</a>
+    <ul>
+        <li>html</li>
+        <li>css</li>
+        <li>java script</li>
+        <li>
+            <ul>
+            <li>sama</li>
+            <li>sara</li>
+            <li>Bilal</li>
+            </ul>
+        </li>
+        <ol>
+            <li>ahmed</li>
+            <li>shaimaa</li>
+        </ol>
+    </ul>
+    <!--<dl>=description list-->
+    <!--<dt>=term-->
+    <!--<dd>=description term-->
+        <dl>
+            <dt>HTML</dt>
+            <dd>its an abb for hypertextmarkup language</dd>
+            <dt> CSS</dt>
+            <dd> language of the visuals</dd>
+        </dl>
+        <!--<tr>=term row
+            <tfoot> و <thead> لو شيلتهم عادي مش هياثر بس وجودهم بيرتب الدنيا
+                <th> بيخلي الكلام مميز انه عريض -->
+    <table border="1">
+        <caption>students marks</caption>
+        <thead>
+            <tr>
+                <th>name</th>
+                <th>last</th>
+                <th>marks</th>
+            </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>sama</td>
+            <td>karma</td>
+            <td>90</td>
+          </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="2">total</td>
+                <td>three</td>
+            </tr>
+        </tfoot>
+    </table>
+    <p>this is number one paragraph<br></p>
+   <hr/>
+    <p>this is second paragraph<br></p>
+    <!--<div> هو عباره عن قظاع للصفحه بيقسمها يعني
+        <span> في blockلوحده بيخلي الجزء الي جواه -->
+            <div class="romantic">
+                <div class="book">
+                    <h3>loving you</h3>
+                    <p>book caption</p>
+                    <span>100</span>
+                    &lt;s&gt;
+                </div>
+            </div>
+            <!--لو في علامه عوزه اظبعها زي مثلا "<" بحظ &lt;-->
+            <div class="header">
+                <h2>logo</h2>
+                <ul>
+                    <li>Home</li>
+                    <li>HOUSE</li>
+                    <li>henry</li>
+                </ul>
+            </div>
+            <hr/>
+            <div class="content">
+                content
+            </div>
+            <form action=""method=>
+                <div><label>username</label>
+                    <input type="text" required placeholder="username"> </div>
+                  <br>
+               <div><label>password</label>
+                <input type="password" required  minlength="10"> </div>
+                <input type="submit">
+                <label>email</label>
+                <input type="text" required placeholder="write a valid email" value="s@il,k">
+                <input type="reset" value="Reset" >
+                <input type="range" name="range" min="0" max="100" step="20">
+                <label>number</label>
+                <input type="number" name="number" autofocus >
+                
+    
+            <!--(action= )we write it beside the form atribute to send the info to the written file-->
+            <!--(method)wrriten beside form atribute if we write (post beside it the info entered doesnt appear in the url ) 
+            vise versa when we write (get)--> 
+            <hr/>
+            <br/>
+            <div>
+                <input id="win" type="radio" name="os" value="windows" checked>
+                <label for="win">windows</label>
+            </div>
+            <br/>
+            <div>
+                <input type="radio" name="os" value="samsoma">
+                <label>samsoma</label>
+            </div>
+            <div>
+                <input id="win" type="checkbox" name="os" value="windows" checked>
+                <label for="win">windows</label>
+            </div>
+            <div>
+                <input id="win" type="checkbox" name="os" value="windows" checked>
+                <label for="win">windows</label>
+            </div>
+            <!-- (radio) allows u to only choose onr item
+            (checkbox)allows u to choose many items at once-->
+            <label>book</label>
+            <select name="book" multiple>
+                <!--(multiple)used so we can choose two or more inputs at the same time-->
+                <optgroup label="romantic">
+                 <option value="1" selected> book1</option><!-- (selected)when i reach this step i find it automaticlly selected-->
+                 <option value="2">book2</option>
+                 <option value="3">book3</option>
+                </optgroup>
+                <optgroup label="police">
+                 <option value="4"> book4</option>
+                 <option value="5">book5</option>
+                 <option value="6">book6</option>
+
+                </optgroup>
+            </select>
+            <br/>
+            <div>
+                <label> choose file</label>
+                <input type="file">
+            </div>
+            <div>
+                <label> seaech</label>
+                <input type="search">
+            </div>
+            <div>
+                <label> url</label>
+                <input type="url">
+            </div>
+            <div>
+                <label> Date</label>
+                <input type="date">
+            </div>
+            <div>
+                <label> month</label>
+                <input type="month">
+            </div>
+            <div>
+                <label> time</label>
+                <input type="time">
+            </div>
+            <input list="programming" name="prog">
+
+            <datalist id="programming">
+                <option value="c">
+                <option value="c++">
+                <option value="c#">
+                <option value="python">
+                <option value="pascal">
+            </datalist>
+        </form>
+        <q>this is my world</q>
+        <blockquote></blockquote>
+        <button>click</button>
+        <p>السلام2 welcome</p>
+        <p><bdl>السلام</bdl>2welcome</p>
+        <p>
+            this 
+            is 
+            samsoma
+        </p>
+        <pre>this
+            is
+            samsoma
+        </pre>
+            
+
+
+  </body>
+</html>
